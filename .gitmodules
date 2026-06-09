@@ -1,0 +1,3 @@
+[submodule "extern/fsp"]
+	path = extern/fsp
+	url = https://github.com/renesas/fsp.git
